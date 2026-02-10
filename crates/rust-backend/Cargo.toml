@@ -1,0 +1,16 @@
+[package]
+name = "rust-backend"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+triton-backend = { path = "../triton-backend" }
+libc = "0.2"
+libloading = "0.8"
+thiserror = "1.0"
+# We need to invoke cargo
+# std is implicitly available, no need to declare it
+

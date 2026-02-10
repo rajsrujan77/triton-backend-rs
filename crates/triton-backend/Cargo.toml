@@ -1,0 +1,13 @@
+[package]
+name = "triton-backend"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+# It is a normal library for Rust consumers (models), but can also be cdylib if needed for some reason.
+# For now, just 'lib'.
+crate-type = ["lib"]
+
+[dependencies]
+libc = "0.2"
+thiserror = "1.0"

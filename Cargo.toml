@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "crates/triton-backend",
+    "crates/rust-backend"
+]
+resolver = "2"
